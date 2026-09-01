@@ -10,6 +10,7 @@
 - [۸ MTProto](MTProto)
 - [۹ تنظیمات](Settings)
 - [۱۰ تلگرام](Telegram)
+- [۱۱ اتصال هوشمند](Smart)
 
 **مرجع**
 - [ظاهر](Appearance)

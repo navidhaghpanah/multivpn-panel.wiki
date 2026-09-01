@@ -14,6 +14,7 @@
 8. [MTProto](MTProto)
 9. [تنظیمات، دامنه، بکاپ، تم](Settings)
 10. [ربات تلگرام](Telegram)
+11. [اتصال هوشمند](Smart)
 
 ظاهر: [رنگ و برند](Appearance) · [پورت‌ها](Ports) · [معماری](Architecture) · [چیدمان](Layout)
 
