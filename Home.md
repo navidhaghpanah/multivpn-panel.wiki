@@ -1,6 +1,6 @@
 # NH MultiVPN
 
-پنل VPN روی Ubuntu 22.04 / 24.04. نویسندگان: **Navid Haghpanah** · **Chief of Staff**
+پنل VPN روی Ubuntu 22.04 / 24.04. نویسندگان: **Navid Haghpanah** · **Grok Bot**
 
 ## همه مرحله‌ها
 

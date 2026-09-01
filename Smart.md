@@ -17,11 +17,11 @@
 
 رتبه بدون کلید API هم کار می‌کند (سه پیشنهاد بالا با دلیل فارسی/انگلیسی و URI در صورت وجود).
 
-## مدل اختیاری (AIaaS ابر آروان)
+## مدل اختیاری (Gateway سازگار با OpenAI)
 
 Settings → کارت **اتصال هوشمند — مدل**:
 
-- **Gateway URL** — آدرس کامل Gateway از پنل AIaaS آروان (پایهٔ OpenAI-compatible، معمولاً با `/v1`). `napi.arvancloud.ir` نیست.
+- **Gateway URL** — آدرس کامل Gateway سازگار با OpenAI (معمولاً با `/v1`).
 - **API key**
 - **model** — شناسهٔ دقیق همان endpoint؛ از پیش پر نمی‌شود.
 
